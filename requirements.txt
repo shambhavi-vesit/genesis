@@ -5,3 +5,5 @@ qiskit
 qiskit-aer
 pyyaml
 scipy
+fastapi
+uvicorn
